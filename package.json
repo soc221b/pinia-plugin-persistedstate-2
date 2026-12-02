@@ -67,7 +67,7 @@
     "prettier": "3.9.6",
     "rimraf": "6.1.4",
     "size-limit": "12.1.0",
-    "ts-jest": "29.4.12",
+    "ts-jest": "29.4.15",
     "typescript": "5.8.3",
     "vite": "8.2.4",
     "vite-plugin-dts": "5.0.3",
