@@ -58,7 +58,7 @@
     "@size-limit/preset-small-lib": "12.1.0",
     "@types/jest": "30.0.0",
     "@types/node": "24.13.3",
-    "@vue/test-utils": "2.4.11",
+    "@vue/test-utils": "2.6.0",
     "change-case": "5.4.4",
     "husky": "9.1.7",
     "jest": "30.4.2",
