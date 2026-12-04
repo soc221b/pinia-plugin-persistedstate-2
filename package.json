@@ -64,7 +64,7 @@
     "jest": "30.4.2",
     "jest-environment-jsdom": "30.4.1",
     "pinia": "3.0.4",
-    "prettier": "3.9.6",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "size-limit": "12.1.0",
     "ts-jest": "29.4.15",
