@@ -55,7 +55,7 @@ jobs:
 
       - run: npm run check-size
 
-      - uses: JS-DevTools/npm-publish@v4.1.5
+      - uses: JS-DevTools/npm-publish@v4.1.6
         if: github.ref_name == 'main'
         id: publish
         with:
