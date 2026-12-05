@@ -12,7 +12,7 @@
     "pinia": "2.3.1",
     "quasar": "2.32.2",
     "vue": "3.5.47",
-    "vue-router": "4.6.5"
+    "vue-router": "5.6.1"
   },
   "devDependencies": {
     "@babel/core": "7.29.17",
