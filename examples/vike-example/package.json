@@ -24,7 +24,7 @@
     "ts-node": "10.9.2",
     "typescript": "5.8.3",
     "vike": "0.4.271",
-    "vite": "8.2.4",
+    "vite": "8.4.1",
     "vue": "3.5.47"
   },
   "type": "module"
