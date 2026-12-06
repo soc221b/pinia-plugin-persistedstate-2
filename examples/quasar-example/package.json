@@ -10,7 +10,7 @@
     "@quasar/extras": "1.18.0",
     "core-js": "3.51.0",
     "pinia": "2.3.1",
-    "quasar": "2.32.2",
+    "quasar": "2.36.0",
     "vue": "3.5.47",
     "vue-router": "4.6.5"
   },
