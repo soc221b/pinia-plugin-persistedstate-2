@@ -16,7 +16,7 @@
     "@types/json-stringify-safe": "5.0.3",
     "@vitejs/plugin-vue": "6.1.1",
     "typescript": "5.8.3",
-    "vite": "8.2.4",
+    "vite": "8.4.1",
     "vue-tsc": "3.4.0"
   }
 }
