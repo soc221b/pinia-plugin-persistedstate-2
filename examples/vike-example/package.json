@@ -17,7 +17,7 @@
     "compression": "1.8.2",
     "cookie": "1.1.1",
     "cross-env": "10.1.0",
-    "express": "5.2.1",
+    "express": "5.3.0",
     "js-cookie": "3.0.8",
     "pinia": "3.0.4",
     "sirv": "3.0.2",
