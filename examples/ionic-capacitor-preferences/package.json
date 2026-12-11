@@ -7,9 +7,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@capacitor/android": "6.2.4",
-    "@capacitor/core": "6.2.4",
-    "@capacitor/ios": "6.2.4",
+    "@capacitor/android": "9.2.0",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0",
     "@capacitor/preferences": "6.0.4",
     "@ionic/vue": "8.6.5",
     "@ionic/vue-router": "8.6.5",
@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@babel/types": "7.29.17",
-    "@capacitor/cli": "6.2.4",
+    "@capacitor/cli": "9.2.0",
     "@types/node": "24.19.4",
     "@vitejs/plugin-vue": "6.1.1",
     "typescript": "5.8.3",
